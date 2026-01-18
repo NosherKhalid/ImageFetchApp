@@ -6,14 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1F0F2F992F13BDAC0025CA47 /* CoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F0F2F982F13BDAC0025CA47 /* CoreKit */; settings = {ATTRIBUTES = (Required, ); }; };
+		1F3D81F62F13BCA000323273 /* ImageListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3D81F52F13BCA000323273 /* ImageListFeature */; };
+		1F3D81F92F13BCB600323273 /* ImageDetailFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3D81F82F13BCB600323273 /* ImageDetailFeature */; };
+		1F840C332F1CCF8B008C0422 /* NetworkKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F840C322F1CCF8B008C0422 /* NetworkKit */; };
+		1F88124A2F13A47D00142CF5 /* ImageListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F8812492F13A47D00142CF5 /* ImageListFeature */; };
+		1F88124D2F13A49000142CF5 /* ImageDetailFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F88124C2F13A49000142CF5 /* ImageDetailFeature */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1F20EEE32F138E7000ED2CFF /* ImageFetchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageFetchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F8812522F13A63400142CF5 /* ImageFetchAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageFetchAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1F20EEE52F138E7000ED2CFF /* ImageFetchApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ImageFetchApp;
+			sourceTree = "<group>";
+		};
+		1F8812532F13A63400142CF5 /* ImageFetchAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ImageFetchAppTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +38,19 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1F3D81F92F13BCB600323273 /* ImageDetailFeature in Frameworks */,
+				1F3D81F62F13BCA000323273 /* ImageListFeature in Frameworks */,
+				1F88124D2F13A49000142CF5 /* ImageDetailFeature in Frameworks */,
+				1F88124A2F13A47D00142CF5 /* ImageListFeature in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F88124F2F13A63400142CF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F840C332F1CCF8B008C0422 /* NetworkKit in Frameworks */,
+				1F0F2F992F13BDAC0025CA47 /* CoreKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +61,8 @@
 			isa = PBXGroup;
 			children = (
 				1F20EEE52F138E7000ED2CFF /* ImageFetchApp */,
+				1F8812532F13A63400142CF5 /* ImageFetchAppTests */,
+				1F88125C2F13A87600142CF5 /* Frameworks */,
 				1F20EEE42F138E7000ED2CFF /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +71,16 @@
 			isa = PBXGroup;
 			children = (
 				1F20EEE32F138E7000ED2CFF /* ImageFetchApp.app */,
+				1F8812522F13A63400142CF5 /* ImageFetchAppTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1F88125C2F13A87600142CF5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,10 +103,38 @@
 			);
 			name = ImageFetchApp;
 			packageProductDependencies = (
+				1F8812492F13A47D00142CF5 /* ImageListFeature */,
+				1F88124C2F13A49000142CF5 /* ImageDetailFeature */,
+				1F3D81F52F13BCA000323273 /* ImageListFeature */,
+				1F3D81F82F13BCB600323273 /* ImageDetailFeature */,
 			);
 			productName = ImageFetchApp;
 			productReference = 1F20EEE32F138E7000ED2CFF /* ImageFetchApp.app */;
 			productType = "com.apple.product-type.application";
+		};
+		1F8812512F13A63400142CF5 /* ImageFetchAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F8812562F13A63400142CF5 /* Build configuration list for PBXNativeTarget "ImageFetchAppTests" */;
+			buildPhases = (
+				1F88124E2F13A63400142CF5 /* Sources */,
+				1F88124F2F13A63400142CF5 /* Frameworks */,
+				1F8812502F13A63400142CF5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1F8812532F13A63400142CF5 /* ImageFetchAppTests */,
+			);
+			name = ImageFetchAppTests;
+			packageProductDependencies = (
+				1F0F2F982F13BDAC0025CA47 /* CoreKit */,
+				1F840C322F1CCF8B008C0422 /* NetworkKit */,
+			);
+			productName = ImageFetchAppTests;
+			productReference = 1F8812522F13A63400142CF5 /* ImageFetchAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +149,9 @@
 					1F20EEE22F138E7000ED2CFF = {
 						CreatedOnToolsVersion = 26.2;
 					};
+					1F8812512F13A63400142CF5 = {
+						CreatedOnToolsVersion = 26.2;
+					};
 				};
 			};
 			buildConfigurationList = 1F20EEDE2F138E7000ED2CFF /* Build configuration list for PBXProject "ImageFetchApp" */;
@@ -94,12 +163,19 @@
 			);
 			mainGroup = 1F20EEDA2F138E7000ED2CFF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1F3D81F42F13BCA000323273 /* XCLocalSwiftPackageReference "Packages/ImageListFeature" */,
+				1F3D81F72F13BCB600323273 /* XCLocalSwiftPackageReference "Packages/ImageDetailFeature" */,
+				1F0F2F972F13BDAC0025CA47 /* XCLocalSwiftPackageReference "Packages/CoreKit" */,
+				1F840C312F1CCB03008C0422 /* XCLocalSwiftPackageReference "Packages/NetworkKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1F20EEE42F138E7000ED2CFF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				1F20EEE22F138E7000ED2CFF /* ImageFetchApp */,
+				1F8812512F13A63400142CF5 /* ImageFetchAppTests */,
 			);
 		};
 /* End PBXProject section */
@@ -112,10 +188,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		1F8812502F13A63400142CF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1F20EEDF2F138E7000ED2CFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F88124E2F13A63400142CF5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -259,8 +349,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -291,8 +380,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -307,6 +395,46 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1F8812572F13A63400142CF5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6S64S4J8U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NosherKhalid.ImageFetchAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1F8812582F13A63400142CF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6S64S4J8U7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NosherKhalid.ImageFetchAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -331,7 +459,63 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		1F8812562F13A63400142CF5 /* Build configuration list for PBXNativeTarget "ImageFetchAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F8812572F13A63400142CF5 /* Debug */,
+				1F8812582F13A63400142CF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1F0F2F972F13BDAC0025CA47 /* XCLocalSwiftPackageReference "Packages/CoreKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CoreKit;
+		};
+		1F3D81F42F13BCA000323273 /* XCLocalSwiftPackageReference "Packages/ImageListFeature" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ImageListFeature;
+		};
+		1F3D81F72F13BCB600323273 /* XCLocalSwiftPackageReference "Packages/ImageDetailFeature" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ImageDetailFeature;
+		};
+		1F840C312F1CCB03008C0422 /* XCLocalSwiftPackageReference "Packages/NetworkKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/NetworkKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F0F2F982F13BDAC0025CA47 /* CoreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreKit;
+		};
+		1F3D81F52F13BCA000323273 /* ImageListFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageListFeature;
+		};
+		1F3D81F82F13BCB600323273 /* ImageDetailFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageDetailFeature;
+		};
+		1F840C322F1CCF8B008C0422 /* NetworkKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F840C312F1CCB03008C0422 /* XCLocalSwiftPackageReference "Packages/NetworkKit" */;
+			productName = NetworkKit;
+		};
+		1F8812492F13A47D00142CF5 /* ImageListFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageListFeature;
+		};
+		1F88124C2F13A49000142CF5 /* ImageDetailFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageDetailFeature;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1F20EEDB2F138E7000ED2CFF /* Project object */;
 }
