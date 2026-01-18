@@ -9,6 +9,7 @@
 import XCTest
 @testable import CoreKit
 @testable import NetworkKit
+@testable import CacheKit
 
 
 final class ImageFetchAppTests: XCTestCase {

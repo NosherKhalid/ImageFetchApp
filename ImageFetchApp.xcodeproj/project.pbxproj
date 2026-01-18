@@ -11,6 +11,7 @@
 		1F3D81F62F13BCA000323273 /* ImageListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3D81F52F13BCA000323273 /* ImageListFeature */; };
 		1F3D81F92F13BCB600323273 /* ImageDetailFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F3D81F82F13BCB600323273 /* ImageDetailFeature */; };
 		1F840C332F1CCF8B008C0422 /* NetworkKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F840C322F1CCF8B008C0422 /* NetworkKit */; };
+		1F840C462F1CD463008C0422 /* CacheKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1F840C452F1CD463008C0422 /* CacheKit */; };
 		1F88124A2F13A47D00142CF5 /* ImageListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F8812492F13A47D00142CF5 /* ImageListFeature */; };
 		1F88124D2F13A49000142CF5 /* ImageDetailFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 1F88124C2F13A49000142CF5 /* ImageDetailFeature */; };
 /* End PBXBuildFile section */
@@ -51,6 +52,7 @@
 			files = (
 				1F840C332F1CCF8B008C0422 /* NetworkKit in Frameworks */,
 				1F0F2F992F13BDAC0025CA47 /* CoreKit in Frameworks */,
+				1F840C462F1CD463008C0422 /* CacheKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,6 +133,7 @@
 			packageProductDependencies = (
 				1F0F2F982F13BDAC0025CA47 /* CoreKit */,
 				1F840C322F1CCF8B008C0422 /* NetworkKit */,
+				1F840C452F1CD463008C0422 /* CacheKit */,
 			);
 			productName = ImageFetchAppTests;
 			productReference = 1F8812522F13A63400142CF5 /* ImageFetchAppTests.xctest */;
@@ -168,6 +171,7 @@
 				1F3D81F72F13BCB600323273 /* XCLocalSwiftPackageReference "Packages/ImageDetailFeature" */,
 				1F0F2F972F13BDAC0025CA47 /* XCLocalSwiftPackageReference "Packages/CoreKit" */,
 				1F840C312F1CCB03008C0422 /* XCLocalSwiftPackageReference "Packages/NetworkKit" */,
+				1F840C442F1CD463008C0422 /* XCLocalSwiftPackageReference "Packages/CacheKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1F20EEE42F138E7000ED2CFF /* Products */;
@@ -487,6 +491,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/NetworkKit;
 		};
+		1F840C442F1CD463008C0422 /* XCLocalSwiftPackageReference "Packages/CacheKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CacheKit;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -506,6 +514,10 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 1F840C312F1CCB03008C0422 /* XCLocalSwiftPackageReference "Packages/NetworkKit" */;
 			productName = NetworkKit;
+		};
+		1F840C452F1CD463008C0422 /* CacheKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CacheKit;
 		};
 		1F8812492F13A47D00142CF5 /* ImageListFeature */ = {
 			isa = XCSwiftPackageProductDependency;
