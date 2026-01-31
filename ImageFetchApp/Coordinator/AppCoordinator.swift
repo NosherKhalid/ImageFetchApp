@@ -13,7 +13,9 @@ import CacheKit
 import ImageServiceKit
 import ImageListFeature
 
-class AppCoordinator: ObservableObject {
+@MainActor
+@Observable
+class AppCoordinator {
     
     private let imageService: ImageServiceImpl
     
@@ -38,9 +40,12 @@ class AppCoordinator: ObservableObject {
             imageCache: imageCache,
             clientId: clientId
         )
+        
+        print("✅ AppCoordinator initialized")
     }
     
     func start() -> some View {
+        print("✅ AppCoordinator.start() called")
         let coordinator = ImageListCoordinator(imageService: imageService)
         return coordinator.start()
     }
