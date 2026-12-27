@@ -32,8 +32,8 @@ class AppCoordinator {
         
         let imageCache = try! ImageCache(diskCacheDirectory: cacheDirectory)
         
-        // Unsplash API key
-        let clientId = "mtRmXQ64xZc12GZrVWYt0j8FPg7LxuDNQjlssSBzOgs"
+        // Unsplash API key (see Secrets.example.swift)
+        let clientId = Secrets.unsplashClientID
         
         self.imageService = ImageServiceImpl(
             networkClient: networkClient,

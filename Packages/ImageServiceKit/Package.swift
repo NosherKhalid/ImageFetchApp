@@ -20,11 +20,11 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(path: "/Users/nosherkhalid/Downloads/iOS Projects/ImageFetchApp/Packages/CoreKit"),
+        .package(path: "../CoreKit"),
         
-        .package(path: "/Users/nosherkhalid/Downloads/iOS Projects/ImageFetchApp/Packages/NetworkKit"),
+        .package(path: "../NetworkKit"),
         
-        .package(path: "/Users/nosherkhalid/Downloads/iOS Projects/ImageFetchApp/Packages/CacheKit")
+        .package(path: "../CacheKit")
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.

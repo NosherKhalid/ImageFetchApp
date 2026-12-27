@@ -59,3 +59,8 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Secrets and local files
+ImageFetchApp/Secrets.swift
+.swiftpm/
+.DS_Store
